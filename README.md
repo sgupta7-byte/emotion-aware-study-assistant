@@ -7,6 +7,6 @@ Test: 2 scenarios (calm, frustrated) x 2 messages x 3 seeds = 60 replies, scored
 
 Files:
 - LLM_Synchronised_Study_Aid.ipynb: training and test code (run in Google Colab, T4 GPU)
-- results_3_seeds.txt: all 60 replies and average word counts
+- results_final_3seeds.txt: all 60 replies and average word counts
 
 Data: ESConv (Liu et al., 2021) is not included; download it from its original source.
